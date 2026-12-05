@@ -71,7 +71,7 @@ if(APPLE AND EXISTS "${AE_SDK_EXAMPLES}/Headers/AE_Effect.h")
         MACOSX_BUNDLE_INFO_PLIST "${CMAKE_CURRENT_SOURCE_DIR}/plugin/Info.plist.in"
         MACOSX_BUNDLE_BUNDLE_NAME ${AFFT_PLUGIN_NAME}
         MACOSX_BUNDLE_GUI_IDENTIFIER "local.afterfft.audiobands"
-        MACOSX_BUNDLE_SHORT_VERSION_STRING "0.1.0"
+        MACOSX_BUNDLE_SHORT_VERSION_STRING "0.3.0"
         CXX_VISIBILITY_PRESET hidden
     )
     # PiPL と PkgInfo をバンドルに入れてから、最後に ad-hoc 署名する
