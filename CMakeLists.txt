@@ -1,4 +1,6 @@
 cmake_minimum_required(VERSION 3.20)
+# 配布したプラグインを古い macOS でも読み込めるように、対応する下限を固定する（project より前に置く）
+set(CMAKE_OSX_DEPLOYMENT_TARGET "12.0" CACHE STRING "対応する macOS の下限")
 project(afterFFT CXX)
 
 set(CMAKE_CXX_STANDARD 17)
