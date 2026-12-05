@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="760" height="260" viewBox="0 0 760 260" font-family="'Hiragino Sans','Hiragino Kaku Gothic ProN','Noto Sans JP','Yu Gothic',sans-serif">
+<rect width="760" height="260" fill="#ffffff"/>
+<text x="170" y="28" font-size="15" fill="#1f2328" text-anchor="middle" font-weight="bold">原点が中央だと上下に伸びる</text>
+<line x1="40" y1="200" x2="300" y2="200" stroke="#d0d7de" stroke-width="2"/>
+<rect x="70" y="109.0" width="40" height="42.0" rx="3" fill="#8c959f"/>
+<circle cx="90" cy="130" r="5" fill="#fff" stroke="#e8590c" stroke-width="2.5"/>
+<rect x="145" y="81.0" width="40" height="98.0" rx="3" fill="#8c959f"/>
+<circle cx="165" cy="130" r="5" fill="#fff" stroke="#e8590c" stroke-width="2.5"/>
+<rect x="220" y="60.0" width="40" height="140.0" rx="3" fill="#8c959f"/>
+<circle cx="240" cy="130" r="5" fill="#fff" stroke="#e8590c" stroke-width="2.5"/>
+<text x="170" y="230" font-size="12" fill="#57606a" text-anchor="middle" font-weight="normal">○ = レイヤーの原点（スケールの中心）</text>
+<text x="570" y="28" font-size="15" fill="#1f2328" text-anchor="middle" font-weight="bold">原点を下端にすると上に伸びる</text>
+<line x1="440" y1="200" x2="700" y2="200" stroke="#d0d7de" stroke-width="2"/>
+<rect x="470" y="158.0" width="40" height="42.0" rx="3" fill="#ff4d40"/>
+<circle cx="490" cy="200" r="5" fill="#fff" stroke="#e8590c" stroke-width="2.5"/>
+<rect x="545" y="102.0" width="40" height="98.0" rx="3" fill="#ff4d40"/>
+<circle cx="565" cy="200" r="5" fill="#fff" stroke="#e8590c" stroke-width="2.5"/>
+<rect x="620" y="60.0" width="40" height="140.0" rx="3" fill="#ff4d40"/>
+<circle cx="640" cy="200" r="5" fill="#fff" stroke="#e8590c" stroke-width="2.5"/>
+<text x="570" y="230" font-size="12" fill="#57606a" text-anchor="middle" font-weight="normal">○ = レイヤーの原点（スケールの中心）</text>
+</svg>

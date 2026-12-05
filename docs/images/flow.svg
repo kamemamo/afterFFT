@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="980" height="250" viewBox="0 0 980 250" font-family="'Hiragino Sans','Hiragino Kaku Gothic ProN','Noto Sans JP','Yu Gothic',sans-serif">
+<rect width="980" height="250" fill="#ffffff"/>
+<defs><marker id="arr" markerWidth="10" markerHeight="10" refX="8" refY="5" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#57606a"/></marker></defs>
+<rect x="20" y="40" width="160" height="150" rx="12" fill="#f6f8fa" stroke="#d0d7de" stroke-width="2"/>
+<text x="100.0" y="70" font-size="16" fill="#1f2328" text-anchor="middle" font-weight="bold">音声レイヤー</text>
+<text x="100.0" y="174" font-size="12" fill="#57606a" text-anchor="middle" font-weight="normal">曲や効果音</text>
+<line x1="184" y1="115.0" x2="210" y2="115.0" stroke="#57606a" stroke-width="2.5" marker-end="url(#arr)"/>
+<rect x="215" y="40" width="160" height="150" rx="12" fill="#fff4e6" stroke="#e8590c" stroke-width="2"/>
+<text x="295.0" y="70" font-size="16" fill="#1f2328" text-anchor="middle" font-weight="bold">Analyze ボタン</text>
+<text x="295.0" y="174" font-size="12" fill="#57606a" text-anchor="middle" font-weight="normal">周波数ごとの強さを計算</text>
+<line x1="379" y1="115.0" x2="405" y2="115.0" stroke="#57606a" stroke-width="2.5" marker-end="url(#arr)"/>
+<rect x="410" y="40" width="160" height="150" rx="12" fill="#f6f8fa" stroke="#d0d7de" stroke-width="2"/>
+<text x="490.0" y="70" font-size="16" fill="#1f2328" text-anchor="middle" font-weight="bold">出力スライダー</text>
+<text x="490.0" y="174" font-size="12" fill="#57606a" text-anchor="middle" font-weight="normal">1 フレームごとに 0〜100</text>
+<line x1="574" y1="115.0" x2="600" y2="115.0" stroke="#57606a" stroke-width="2.5" marker-end="url(#arr)"/>
+<rect x="605" y="40" width="160" height="150" rx="12" fill="#f6f8fa" stroke="#d0d7de" stroke-width="2"/>
+<text x="685.0" y="70" font-size="16" fill="#1f2328" text-anchor="middle" font-weight="bold">エクスプレッション</text>
+<text x="685.0" y="174" font-size="12" fill="#57606a" text-anchor="middle" font-weight="normal">スライダーの値を参照</text>
+<line x1="769" y1="115.0" x2="795" y2="115.0" stroke="#57606a" stroke-width="2.5" marker-end="url(#arr)"/>
+<rect x="800" y="40" width="160" height="150" rx="12" fill="#f6f8fa" stroke="#d0d7de" stroke-width="2"/>
+<text x="880.0" y="70" font-size="16" fill="#1f2328" text-anchor="middle" font-weight="bold">動かしたい値</text>
+<text x="880.0" y="174" font-size="12" fill="#57606a" text-anchor="middle" font-weight="normal">スケール・不透明度など</text>
+<polyline points="40.0,122.0 41.0,114.8 42.0,110.6 43.0,113.1 44.0,122.4 45.0,133.4 46.0,138.5 47.0,133.5 48.0,121.2 49.0,109.8 50.0,106.6 51.0,112.6 52.0,123.0 53.0,131.5 54.0,134.1 55.0,130.0 56.0,120.6 57.0,110.2 58.0,104.8 59.0,109.9 60.0,124.7 61.0,140.7 62.0,146.6 63.0,137.2 64.0,118.2 65.0,102.7 66.0,100.1 67.0,110.4 68.0,125.1 69.0,134.7 70.0,135.3 71.0,128.8 72.0,119.8 73.0,113.0 74.0,111.5 75.0,116.2 76.0,124.5 77.0,131.3 78.0,132.2 79.0,127.0 80.0,119.6 81.0,112.7 82.0,110.2 83.0,115.4 84.0,125.9 85.0,135.2 86.0,136.5 87.0,129.0 88.0,117.8 89.0,110.2 90.0,110.1 91.0,116.6 92.0,125.8 93.0,133.2 94.0,134.9 95.0,128.6 96.0,115.9 97.0,103.8 98.0,101.2 99.0,112.2 100.0,131.3 101.0,145.8 102.0,145.6 103.0,131.3 104.0,113.2 105.0,103.2 106.0,105.6 107.0,116.4 108.0,127.7 109.0,133.6 110.0,132.4 111.0,125.7 112.0,117.1 113.0,111.0 114.0,111.2 115.0,118.2 116.0,127.6 117.0,133.1 118.0,131.5 119.0,124.7 120.0,117.2 121.0,111.2 122.0,111.3 123.0,118.6 124.0,128.7 125.0,134.9 126.0,133.1 127.0,124.9 128.0,115.8 129.0,110.8 130.0,112.1 131.0,119.4 132.0,129.5 133.0,137.3 134.0,136.9 135.0,125.8 136.0,109.2 137.0,98.0 138.0,101.1 139.0,117.7 140.0,137.0 141.0,146.1 142.0,140.0 143.0,124.8 144.0,111.2 145.0,106.5 146.0,111.2 147.0,120.6 148.0,129.4 149.0,133.6 150.0,131.2 151.0,123.1 152.0,113.5 153.0,108.4 154.0,111.6 155.0,121.1 156.0,130.5 157.0,133.8 158.0,129.8 159.0,122.4 160.0,115.0" fill="none" stroke="#57606a" stroke-width="1.5"/>
+<rect x="245" y="91.0" width="20" height="45.0" fill="#ff4d40" rx="2"/>
+<rect x="272" y="98.5" width="20" height="37.5" fill="#f2c200" rx="2"/>
+<rect x="299" y="113.5" width="20" height="22.5" fill="#3bb8f5" rx="2"/>
+<rect x="326" y="106.0" width="20" height="30.0" fill="#8c959f" rx="2"/>
+<text x="295.0" y="152" font-size="10" fill="#57606a" text-anchor="middle" font-weight="normal">Bass Mid High Custom</text>
+<path d="M432,119.0 L439,126.0 L432,133.0 L425,126.0 z" fill="#6e7781"/>
+<path d="M451,109.36441814582807 L458,116.36441814582807 L451,123.36441814582807 L444,116.36441814582807 z" fill="#6e7781"/>
+<path d="M470,113.84498628178535 L477,120.84498628178535 L470,127.84498628178535 L463,120.84498628178535 z" fill="#6e7781"/>
+<path d="M489,125.87766159183974 L496,132.87766159183974 L489,139.87766159183974 L482,132.87766159183974 z" fill="#6e7781"/>
+<path d="M508,127.83454655720152 L515,134.83454655720152 L508,141.83454655720152 L501,134.83454655720152 z" fill="#6e7781"/>
+<path d="M527,116.84880011912185 L534,123.84880011912185 L527,130.84880011912185 L520,123.84880011912185 z" fill="#6e7781"/>
+<path d="M546,109.01456654625395 L553,116.01456654625395 L546,123.01456654625395 L539,116.01456654625395 z" fill="#6e7781"/>
+<line x1="422" y1="148" x2="558" y2="148" stroke="#d0d7de" stroke-width="2"/>
+<rect x="618" y="92" width="134" height="56" rx="6" fill="#24292f"/>
+<text x="626" y="112" font-size="11" fill="#a5d6ff" text-anchor="start" font-weight="normal" font-family="'SF Mono',Menlo,Consolas,monospace">effect(...)("Bass")</text>
+<text x="626" y="132" font-size="11" fill="#ffa657" text-anchor="start" font-weight="normal" font-family="'SF Mono',Menlo,Consolas,monospace">[100+s, 100+s]</text>
+<circle cx="850" cy="122" r="16" fill="none" stroke="#ff4d40" stroke-width="2" stroke-dasharray="4 3"/>
+<circle cx="905" cy="122" r="30" fill="#ff4d40"/>
+<line x1="870" y1="122" x2="872" y2="122" stroke="#57606a" stroke-width="2" marker-end="url(#arr)"/>
+<text x="490.0" y="232" font-size="13" fill="#57606a" text-anchor="middle" font-weight="normal">Analyze を押したときに一度だけ解析し、結果はキーフレームとして残る（再生中は計算しない）</text>
+</svg>

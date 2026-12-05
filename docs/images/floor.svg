@@ -1,0 +1,60 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="980" height="430" viewBox="0 0 980 430" font-family="'Hiragino Sans','Hiragino Kaku Gothic ProN','Noto Sans JP','Yu Gothic',sans-serif">
+<rect width="980" height="430" fill="#ffffff"/>
+<defs><marker id="a2" markerWidth="10" markerHeight="10" refX="8" refY="5" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#57606a"/></marker></defs>
+<text x="20" y="30" font-size="14" fill="#1f2328" text-anchor="start" font-weight="bold">帯域の音量（dBFS）</text>
+<line x1="90" y1="60" x2="90" y2="340" stroke="#57606a" stroke-width="1.5"/>
+<line x1="85" y1="60.0" x2="90" y2="60.0" stroke="#57606a"/>
+<text x="80" y="64.0" font-size="12" fill="#57606a" text-anchor="end" font-weight="normal">0</text>
+<line x1="85" y1="130.0" x2="90" y2="130.0" stroke="#57606a"/>
+<text x="80" y="134.0" font-size="12" fill="#57606a" text-anchor="end" font-weight="normal">-20</text>
+<line x1="85" y1="200.0" x2="90" y2="200.0" stroke="#57606a"/>
+<text x="80" y="204.0" font-size="12" fill="#57606a" text-anchor="end" font-weight="normal">-40</text>
+<line x1="85" y1="270.0" x2="90" y2="270.0" stroke="#57606a"/>
+<text x="80" y="274.0" font-size="12" fill="#57606a" text-anchor="end" font-weight="normal">-60</text>
+<line x1="85" y1="340.0" x2="90" y2="340.0" stroke="#57606a"/>
+<text x="80" y="344.0" font-size="12" fill="#57606a" text-anchor="end" font-weight="normal">-80</text>
+<rect x="146" y="70.5" width="28" height="59.5" rx="4" fill="#cf222e" opacity="0.85"/>
+<text x="160" y="150.0" font-size="12" fill="#cf222e" text-anchor="middle" font-weight="bold">音量の大きい曲</text>
+<text x="178" y="74.5" font-size="11" fill="#cf222e" text-anchor="start" font-weight="normal">最大</text>
+<rect x="221" y="147.5" width="28" height="59.5" rx="4" fill="#0969da" opacity="0.85"/>
+<text x="235" y="227.0" font-size="12" fill="#0969da" text-anchor="middle" font-weight="bold">小さい曲</text>
+<text x="253" y="151.5" font-size="11" fill="#0969da" text-anchor="start" font-weight="normal">最大</text>
+<text x="460" y="30" font-size="15" fill="#1f2328" text-anchor="middle" font-weight="bold">Floor From Peak オフ（絶対）</text>
+<text x="460" y="48" font-size="12" fill="#57606a" text-anchor="middle" font-weight="normal">Floor -60 dB 〜 0 dB を 0〜100 に</text>
+<line x1="400" y1="80" x2="400" y2="320" stroke="#57606a" stroke-width="1.5"/>
+<line x1="395" y1="320.0" x2="400" y2="320.0" stroke="#57606a"/>
+<text x="392" y="324.0" font-size="11" fill="#57606a" text-anchor="end" font-weight="normal">0</text>
+<line x1="395" y1="200.0" x2="400" y2="200.0" stroke="#57606a"/>
+<text x="392" y="204.0" font-size="11" fill="#57606a" text-anchor="end" font-weight="normal">50</text>
+<line x1="395" y1="80.0" x2="400" y2="80.0" stroke="#57606a"/>
+<text x="392" y="84.0" font-size="11" fill="#57606a" text-anchor="end" font-weight="normal">100</text>
+<rect x="420" y="92.0" width="28" height="68.00000000000003" rx="4" fill="#cf222e" opacity="0.85"/>
+<text x="452" y="96.0" font-size="11" fill="#cf222e" text-anchor="start" font-weight="normal">95</text>
+<text x="452" y="164.00000000000003" font-size="11" fill="#cf222e" text-anchor="start" font-weight="normal">67</text>
+<rect x="480" y="180.0" width="28" height="68.0" rx="4" fill="#0969da" opacity="0.85"/>
+<text x="512" y="184.0" font-size="11" fill="#0969da" text-anchor="start" font-weight="normal">58</text>
+<text x="512" y="252.0" font-size="11" fill="#0969da" text-anchor="start" font-weight="normal">30</text>
+<text x="460" y="370" font-size="13" fill="#1f2328" text-anchor="middle" font-weight="normal">曲ごとに値の範囲がずれ、</text>
+<text x="460" y="388" font-size="13" fill="#1f2328" text-anchor="middle" font-weight="normal">大きい曲は上に、小さい曲は下に固まる</text>
+<text x="780" y="30" font-size="15" fill="#1f2328" text-anchor="middle" font-weight="bold">Floor From Peak オン（既定）</text>
+<text x="780" y="48" font-size="12" fill="#57606a" text-anchor="middle" font-weight="normal">各帯域の最大から 30 dB 下まで を 0〜100 に</text>
+<line x1="720" y1="80" x2="720" y2="320" stroke="#57606a" stroke-width="1.5"/>
+<line x1="715" y1="320.0" x2="720" y2="320.0" stroke="#57606a"/>
+<text x="712" y="324.0" font-size="11" fill="#57606a" text-anchor="end" font-weight="normal">0</text>
+<line x1="715" y1="200.0" x2="720" y2="200.0" stroke="#57606a"/>
+<text x="712" y="204.0" font-size="11" fill="#57606a" text-anchor="end" font-weight="normal">50</text>
+<line x1="715" y1="80.0" x2="720" y2="80.0" stroke="#57606a"/>
+<text x="712" y="84.0" font-size="11" fill="#57606a" text-anchor="end" font-weight="normal">100</text>
+<rect x="740" y="80.0" width="28" height="136.0" rx="4" fill="#cf222e" opacity="0.85"/>
+<text x="772" y="84.0" font-size="11" fill="#cf222e" text-anchor="start" font-weight="normal">100</text>
+<text x="772" y="220.0" font-size="11" fill="#cf222e" text-anchor="start" font-weight="normal">43</text>
+<rect x="800" y="80.0" width="28" height="136.0" rx="4" fill="#0969da" opacity="0.85"/>
+<text x="832" y="84.0" font-size="11" fill="#0969da" text-anchor="start" font-weight="normal">100</text>
+<text x="832" y="220.0" font-size="11" fill="#0969da" text-anchor="start" font-weight="normal">43</text>
+<text x="780" y="370" font-size="13" fill="#1f2328" text-anchor="middle" font-weight="normal">どちらの曲も同じ範囲になり、</text>
+<text x="780" y="388" font-size="13" fill="#1f2328" text-anchor="middle" font-weight="normal">設定を変えずに使い回せる</text>
+<line x1="270" y1="200" x2="310" y2="200" stroke="#57606a" stroke-width="2.5" marker-end="url(#a2)"/>
+<line x1="590" y1="200" x2="630" y2="200" stroke="#57606a" stroke-width="2.5" marker-end="url(#a2)"/>
+<line x1="600" y1="60" x2="600" y2="390" stroke="#d0d7de" stroke-dasharray="5 5"/>
+<text x="20" y="418" font-size="12" fill="#57606a" text-anchor="start" font-weight="normal">※ 例: 大きい曲の帯域が -20〜-3 dB、小さい曲が -42〜-25 dB で動くとき（正規化をかける前の値）</text>
+</svg>
