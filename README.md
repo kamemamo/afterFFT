@@ -3,13 +3,17 @@
 音声レイヤーの周波数帯（Bass / Mid / High / Custom）ごとの強さを 0〜100 のキーフレームにして、
 エクスプレッションで他のプロパティを動かすための After Effects エフェクトプラグイン。
 
+GitHub: https://github.com/kamemamo/afterFFT
+
 使い方は図入りの [マニュアル](docs/マニュアル.md) を、設計の詳細は [docs/設計.md](docs/設計.md) を見てください。
 
 ## ビルド
 
-必要なもの: Xcode、CMake、After Effects SDK（`sdk/Examples/...` に置く）
+必要なもの: Xcode、CMake、After Effects SDK（`sdk/Examples/...` に置く。SDK はリポジトリに含まれないので、Adobe から入手する）
 
 ```bash
+git clone https://github.com/kamemamo/afterFFT.git
+cd afterFFT
 cmake -S . -B build -DCMAKE_BUILD_TYPE=Release -DCMAKE_OSX_ARCHITECTURES="arm64;x86_64"
 cmake --build build
 ```
