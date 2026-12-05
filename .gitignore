@@ -1,0 +1,8 @@
+# ビルド結果
+build/
+
+# After Effects SDK（Adobe から各自で入手して置く。再配布しない）
+sdk/
+
+# macOS
+.DS_Store
