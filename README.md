@@ -7,6 +7,24 @@ GitHub: https://github.com/kamemamo/afterFFT
 
 使い方は図入りの [マニュアル](docs/マニュアル.md) を、設計の詳細は [docs/設計.md](docs/設計.md) を見てください。
 
+## サンプル
+
+`samples/` に、すぐに試せるサンプルプロジェクトがある。
+
+1. `samples/afterFFT-sample.aep` を開く（`sample-beat.wav` と同じフォルダに置いたまま開く）。
+2. **Bands** レイヤーのエフェクトコントロールで **Analyze** を押す。
+3. 再生すると、4 つの円・値の表示・16 本のバー・背景のフラッシュが音に合わせて動く。
+
+| ファイル | 内容 |
+|---|---|
+| `afterFFT-sample.aep` | サンプルプロジェクト（After Effects 2027 で保存。それより古い AE では開けない） |
+| `sample-beat.wav` | サンプル用の 24 秒のビート。外部の音源は使わず `make_beat.py` で合成したもの |
+| `make_sample.jsx` | 開いているプロジェクトに同じサンプルを作るスクリプト。古い AE ではこちらを使う（**ファイル → スクリプト → スクリプトファイルを実行**） |
+| `make_beat.py` | `sample-beat.wav` を作り直すスクリプト（`python3 make_beat.py sample-beat.wav`） |
+
+ビートは小節ごとに楽器が増える構成（キックとハイハット → ベース → スネアとリード → ブレイク）なので、
+帯域ごとに動き出すタイミングが変わるのを確かめられる。
+
 ## ビルド
 
 必要なもの: Xcode、CMake、After Effects SDK（`sdk/Examples/...` に置く。SDK はリポジトリに含まれないので、Adobe から入手する）
